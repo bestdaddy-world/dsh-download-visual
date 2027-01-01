@@ -1,0 +1,8 @@
+node_modules/
+coverage/
+.DS_Store
+Thumbs.db
+test/.live-server-url
+test/.tmp-proxy-*/
+*.dsh-dv.part
+*.dsh-dv.part.json

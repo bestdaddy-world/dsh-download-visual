@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Download visual",
+    "description": "Automatically manages HTTP file downloads in PowerShell and shows an inline card above the composer with a progress bar, file details, destination and live speed, including pause, resume, cancel, retry and resumable transfers. Downloads or large file writes launched through cua_run_code, when their target path is explicit in the program, are also shown in an observation-only mode with grown bytes and speed; those tasks cannot be paused, cancelled or resumed. The card appears only while a task is active or recently finished, and a compact Download history entry remains when records exist. It never uses a modal or floating overlay."
+  }
+}

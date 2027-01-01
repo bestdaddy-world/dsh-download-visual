@@ -1,0 +1,41 @@
+{
+  "name": "dsh-download-visual",
+  "version": "1.1.1",
+  "private": true,
+  "description": "Automatic download progress, file details and speed above the DSH composer, with managed pwsh transfers plus read-only observation of downloads launched by cua_run_code.",
+  "license": "MIT",
+  "type": "module",
+  "icon": "./assets/icon.svg",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./assets/icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "assets/icon.svg",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20",
+    "dsh": "^0.4.0-rc.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}

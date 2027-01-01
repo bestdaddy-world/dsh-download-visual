@@ -1,0 +1,4 @@
+- insert:
+    - id: download-visual
+      name: 'dsh-download-visual'
+      config: {}
